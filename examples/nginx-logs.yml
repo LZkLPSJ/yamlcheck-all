@@ -1,0 +1,13 @@
+# Example layout for an nginx log rotation config.
+access_log:
+  path: /var/log/nginx/access.log
+  rotate:
+    schedule: daily
+    keep: 14
+    compress: true
+error_log:
+  path: /var/log/nginx/error.log
+  rotate:
+    schedule: weekly
+    keep: 8
+    compress: true
